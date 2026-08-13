@@ -5,7 +5,7 @@ from flask import Flask
 from threading import Thread
 from telebot.types import InlineKeyboardMarkup, InlineKeyboardButton
 TOKEN=os.environ.get('BOT_TOKEN')
-bot=telebot.TeleBot(TOKEN)
+bot=telebot.TeleBot("8854782160:AAF-xsUsbhUoTYP6VC1UczZLJ5olavSe_RI")
 app = Flask('')
 @app.route('/')
 def home():
