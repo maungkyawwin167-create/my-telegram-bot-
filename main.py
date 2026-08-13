@@ -42,8 +42,8 @@ def callback_query(call):
             bot.send_message(call.message.chat.id, "📊 BTC ဈေးနှုန်း ရယူရန် အဆင်မပြေဖြစ်နေပါသည်")
     elif call.data == "usd":
         bot.send_message(call.message.chat.id, "💵 USD to MMK Rate:\n1 USD = 4,500 MMK")
-      if __name__ == "__main__":
-         keep_alive()
-         bot.infinity_polling()
-        
+if __name__ == '__main__':
+    keep_alive()
+    bot.infinity_polling()
       
+    
