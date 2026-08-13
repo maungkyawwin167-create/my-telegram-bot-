@@ -3,9 +3,9 @@ import telebot
 import requests
 from flask import Flask
 from threading import Thread
-from telebot.types import InlineKeyboardMarkup, InlineKeyboardButtoTOKEN = '8854782160:AAF-xsUsbhUoTYP6VC1UczZLJ5olavSe_RI'
-bot = telebot.TeleBot(TOKEN)
-REFERRAL_LINK = "https://accounts.binance.com/register?ref=1022069188"
+from telebot.types import InlineKeyboardMarkup, InlineKeyboardButton
+TOKEN=os.environ.get('BOT_TOKEN')
+bot=telebot.TeleBot(TOKEN)
 app = Flask('')
 @app.route('/')
 def home():
