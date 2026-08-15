@@ -48,9 +48,9 @@ def send_welcome(message):
         "💎 /vip - VIP Group သို့ ဝင်ရောက်ရန် Wallet လိပ်စာများ"
     )
     bot.reply_to(message, welcome_text, parse_mode="Markdown") 
-@bot.message_handler(commands=['forex'])
+@bot.message_handler(commands=['crypto'])
 def crypto_command(message):
-    msg = get_forex_prices()
+    msg = get_crypto_prices()
     bot.reply_to(message, msg, parse_mode="Markdown")
 @bot.message_handler(commands=['vip'])
 def vip_command(message):
